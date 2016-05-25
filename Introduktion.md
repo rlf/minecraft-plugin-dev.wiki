@@ -16,6 +16,6 @@ Forge er baseret på MCP, og tilbyder både klient-side og server-side modifikat
 
 Fælles for Forge Mod Packs er, at de er meget omfattende, dvs. ændrer på mange aspekter af spil-oplevelsen. Det betyder, at der er mange afhængigheder, der gør, at de ofte er flere versioner bagud. Tekkit fungerer f.eks. kun til Minecraft 1.6.4.
 ## Bukkit
-Bukkit er et API der er udviklet til server-plugin udvikling, og helt klart den mest udbredte form for Minecraft servere der er i brug. Der findes et hav af forskellige servere der implementerer Bukkit. Den mest kendte er nok Spigot, der har overtaget udviklingen og vedligeholdelse af Bukkit og CraftBukkit efter [Wolvereness Episoden].
+Bukkit er et API der er udviklet til server-plugin udvikling, og helt klart den mest udbredte form for Minecraft servere der er i brug. Der findes et hav af forskellige servere der implementerer Bukkit. Den mest kendte er nok Spigot, der har overtaget udviklingen og vedligeholdelse af Bukkit og CraftBukkit efter [[Wolvereness Episoden]].
 ## Sponge
 Efter [Wolvereness Episoden] gik en hel del af "de tunge drenge" fra Minecraft Modding Communitiet sammen, og startede Sponge. Sponge er baseret på Forge, men forsøger at introducere et "nyt og bedre API", der kan stå istedet for Bukkit.
